@@ -140,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/0070-climbing-stairs/) | Easy |
+| [0319-bulb-switcher](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/0319-bulb-switcher/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -927,4 +928,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Preet-612/Problem-Solving-DSA-/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
